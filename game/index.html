@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lantern Tide — a day of fishing from the old harbour pier</title>
+<meta name="description" content="Cast from the pier at dawn, watch the bobber, strike on the bite and work twelve species of harbour fish in against their surges. Sell the catch, fill the log, upgrade at the tackle shop before dusk.">
+<style>
+  html, body {
+    margin: 0; height: 100%; overflow: hidden;
+    background: #10222e;
+    display: grid; place-items: center;
+    font-family: system-ui, sans-serif;
+  }
+  #game {
+    display: block;
+    touch-action: none;
+    cursor: crosshair;
+    border-radius: 6px;
+    box-shadow: 0 18px 60px rgba(0, 0, 0, 0.55);
+  }
+  /* Read aloud, never shown: the status line screen readers announce. */
+  #status {
+    position: absolute; width: 1px; height: 1px;
+    overflow: hidden; clip-path: inset(50%); white-space: nowrap;
+  }
+</style>
+</head>
+<body>
+<canvas id="game" aria-label="Lantern Tide fishing game: hold to charge a cast, release to throw, strike when the bobber plunges, then hold to reel the fish in"></canvas>
+<p id="status" role="status" aria-live="polite"></p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
